@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CAMF031211HVZSCRA2
+CAMF031211HVZSCRA2
